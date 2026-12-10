@@ -26,3 +26,17 @@ Git Crash Course at Riphah International University.
 
 ## Developed By
 Alisha Nasreen
+
+## Git Commands Practiced
+
+- git init
+- git status
+- git add
+- git commit
+- git remote
+- git push
+- git pull
+
+This repository demonstrates practical knowledge of Git
+and GitHub version control.
+
